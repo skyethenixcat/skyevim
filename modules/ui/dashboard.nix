@@ -16,6 +16,8 @@ in
     package = spkgs.vimPlugins.dashboard-nvim;
     settings = {
       shortcut_type = "number";
+      change_to_vcs_root = true;
+
       config = {
         project = {
           enable = false;
