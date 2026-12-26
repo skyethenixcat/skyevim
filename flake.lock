@@ -122,11 +122,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797538450,
-        "narHash": "sha256-XqV4e7MsWOcxW6pbiaMAGdJPAdGH+jvBebr6vhJhmAU=",
-        "rev": "d33083e70a19ddc785e800fe616d5458c4651efb",
+        "lastModified": 1797992934,
+        "narHash": "sha256-NFeUcyPREt8VF1JirGRXZF73xicuJQI7wCI4wKI9Z5I=",
+        "rev": "a70507a5bf7d2cf17e49402ec3da4471a4d2867d",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.2936.d33083e70a19/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.3468.a70507a5bf7d/nixexprs.tar.zst"
       },
       "original": {
         "type": "tarball",
@@ -295,11 +295,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1796833122,
-        "narHash": "sha256-NDLID+9nz3/GgMNhfgERcx+WmhcnB/cRRNnSPdM5Ddc=",
+        "lastModified": 1797954614,
+        "narHash": "sha256-uO4F3MQM18EA5YWrn1ZJM7P9oUR91XraS+MfGRR+9Y0=",
         "owner": "skyethenixcat",
         "repo": "skyepkgs",
-        "rev": "4bf32258b229543c2638bb7e1aeebc97f654ddca",
+        "rev": "e9dd9470d9e3c9455062519ae3161c604164c7ab",
         "type": "github"
       },
       "original": {
